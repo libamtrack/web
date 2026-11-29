@@ -308,6 +308,7 @@ export default class FunctionsController extends Component {
 
             this.setState({ lastResult: fun(this.state.formData) });
         } catch (error) {
+            console.error(error);
             this.setState({ isError: true });
         }
     };
@@ -388,6 +389,7 @@ export default class FunctionsController extends Component {
             });
 
         } catch (error) {
+            console.error(error);
             this.setState({ isError: true });
         }
     };
